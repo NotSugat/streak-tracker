@@ -1,0 +1,33 @@
+{
+  "name": "streak-tracker-cli",
+  "version": "1.0.0",
+  "description": "Generate a streak tracker XLSX and PDF from a bundled Excel template.",
+  "license": "MIT",
+  "bin": {
+    "streak-tracker": "./bin/streak-tracker.js"
+  },
+  "main": "src/cli.js",
+  "files": [
+    "bin/",
+    "src/",
+    "Streak Tracker.xlsx",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/streak-tracker.js",
+    "check": "node --check ./bin/streak-tracker.js && node --check ./src/cli.js"
+  },
+  "keywords": [
+    "streak",
+    "tracker",
+    "excel",
+    "pdf",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
